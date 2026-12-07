@@ -1,0 +1,235 @@
+{
+  "users": {
+    "tester@example.com": {
+      "email": "tester@example.com",
+      "createdAt": "2026-12-03T01:41:05.037Z",
+      "lastLoginAt": "2026-12-03T04:45:10.012Z",
+      "passwordHash": "9ddf011339eb81e463e2f5c45b409931:87bd02a597cc742ac49f1e323e9b7551c57afcadc0f8fd0471f7675146de3001e4b01264397a16346753f7648551cabec7a804fd392b53793abee1b242db93ee"
+    },
+    "mariya@gmail.com": {
+      "email": "mariya@gmail.com",
+      "createdAt": "2026-12-03T02:00:28.916Z",
+      "lastLoginAt": "2026-12-03T04:46:26.809Z"
+    },
+    "farrah@gmail.com": {
+      "email": "farrah@gmail.com",
+      "passwordHash": "74004cfe07abbac9cee3bc6d1688e034:4a007165d7afc60fa1a16ee61e259d9df272faae7243f80f536a11db03871fa8483e72dd57c489972f45f286109d73995f97c1281e9b46d37262d748e83b99fc",
+      "createdAt": "2026-12-03T04:48:32.969Z",
+      "lastLoginAt": "2026-12-03T05:07:01.685Z"
+    },
+    "farrahamin90@gmail.com": {
+      "email": "farrahamin90@gmail.com",
+      "passwordHash": "bd0bcf893029217503a0d6fed7311093:fc8f022125d7c29c8ef5ae33316ef6f49fda23d91111c2abb12ec03419776bbc8b7c24af44867ecb1ea3c24dd34a6876f27f02abdf45b088496ede3a49e1ea9c",
+      "createdAt": "2026-12-03T05:24:00.605Z",
+      "lastLoginAt": "2026-12-03T05:24:00.605Z"
+    }
+  },
+  "progress": {
+    "tester@example.com": [
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796262065058,
+        "solved": true,
+        "topic": "Sorting & Searching",
+        "language": "python",
+        "source": "topic",
+        "problemId": "search-binary"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796263152852,
+        "solved": true,
+        "topic": "Sorting & Searching",
+        "language": "python",
+        "source": "topic",
+        "problemId": "search-binary"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796263847919,
+        "solved": true,
+        "topic": "Sorting & Searching",
+        "language": "python",
+        "source": "topic",
+        "problemId": "search-binary"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796264420567,
+        "solved": true,
+        "topic": "Sorting & Searching",
+        "language": "python",
+        "source": "topic",
+        "problemId": "search-binary"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273110198,
+        "solved": true,
+        "topic": "Sorting & Searching",
+        "language": "python",
+        "source": "topic",
+        "problemId": "search-binary"
+      }
+    ],
+    "mariya@gmail.com": [
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796263278897,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "typescript",
+        "source": "current",
+        "problemId": "current-var-1-nums"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796263522467,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "typescript",
+        "source": "current",
+        "problemId": "current-line-14"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796264157739,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "typescript",
+        "source": "topic",
+        "problemId": "arr-two-sum-sorted"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796264175921,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "typescript",
+        "source": "topic",
+        "problemId": "arr-two-sum-sorted"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796264176906,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "typescript",
+        "source": "topic",
+        "problemId": "arr-two-sum-sorted"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796264204320,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "typescript",
+        "source": "topic",
+        "problemId": "arr-max-subarray"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796271792571,
+        "solved": true,
+        "topic": "Current Code",
+        "language": "typescript",
+        "source": "current",
+        "problemId": "current-line-146"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796271808241,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "typescript",
+        "source": "current",
+        "problemId": "current-var-3-mid"
+      }
+    ],
+    "farrah@gmail.com": [
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273560637,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "python",
+        "source": "topic",
+        "problemId": "arr-two-sum-sorted"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273560643,
+        "solved": false,
+        "topic": "Arrays & Two Pointers",
+        "language": "python",
+        "source": "topic",
+        "problemId": "arr-two-sum-sorted"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273566658,
+        "solved": true,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-line-14"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273581164,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-line-1"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273589130,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-var-2-low"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796273734162,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-line-1"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796274663161,
+        "solved": false,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-var-2-low"
+      },
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796274669393,
+        "solved": true,
+        "topic": "Current Code",
+        "language": "python",
+        "source": "current",
+        "problemId": "current-cond-4"
+      }
+    ],
+    "farrahamin90@gmail.com": [
+      {
+        "date": "2026-12-03",
+        "timestamp": 1796275541430,
+        "solved": false,
+        "topic": "Strings & Conditionals",
+        "language": "python",
+        "source": "topic",
+        "problemId": "str-palindrome"
+      }
+    ]
+  }
+}

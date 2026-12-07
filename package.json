@@ -1,0 +1,23 @@
+{
+  "name": "live-code-architecture-visualizer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "tsc -p tsconfig.client.json",
+    "build": "npm run build:server && npm run build:client",
+    "start": "npm run build && node --env-file=.env dist/server.js",
+    "migrate": "npm run build:server && node --env-file=.env dist/migrate-json.js",
+    "test": "npm run build && node tests/verify.js"
+  },
+  "dependencies": {
+    "acorn": "^8.14.1",
+    "express": "^4.21.2",
+    "mysql2": "^3.26.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.7.3"
+  }
+}
