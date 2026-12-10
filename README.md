@@ -1,7 +1,7 @@
 # Live Code & Architecture Visualizer
 
 একটি web-based tool যা JavaScript কোড analyze করে তার structure ও architecture visualize করে। Node.js, TypeScript ও MySQL দিয়ে বানানো।
-![Screenshot](docs/screenshot.png)
+![Screenshot](docs/Screenshot_1.png)
 
 
 ## Features
